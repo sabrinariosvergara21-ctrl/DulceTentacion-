@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dulce Tentación | Pastelería</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <h1>🍰 Dulce Tentación</h1>
+        <p>El sabor de los momentos felices</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- PUBLICIDAD PRINCIPAL -->
+
+        <section id="inicio" class="inicio">
+
+            <h2>¡Endulzá tu día!</h2>
+
+            <p>
+                Descubrí nuestros deliciosos productos,
+                preparados con amor para vos.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+                alt="Deliciosa torta de chocolate">
+
+            <h3>Un pequeño gusto puede alegrar tu día ❤️</h3>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+
+        <section id="productos">
+
+            <h2>Nuestros productos</h2>
+
+            <div class="contenedor">
+
+                <article class="tarjeta">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500"
+                    alt="Torta de chocolate">
+
+                    <h3>Torta de chocolate</h3>
+
+                    <p>Deliciosa torta con mucho chocolate.</p>
+
+                    <p class="precio">$12.000</p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500"
+                    alt="Cupcakes">
+
+                    <h3>Cupcakes</h3>
+
+                    <p>Pequeños pastelitos llenos de sabor.</p>
+
+                    <p class="precio">$3.000</p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500"
+                    alt="Tarta de frutas">
+
+                    <h3>Tarta de frutas</h3>
+
+                    <p>Una combinación fresca y deliciosa.</p>
+
+                    <p class="precio">$9.000</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROMOCIONES -->
+
+        <section id="promociones" class="promociones">
+
+            <h2>¡Promoción especial!</h2>
+
+            <p>
+                Compartí momentos dulces con nuestras
+                preparaciones artesanales.
+            </p>
+
+            <h3>Calidad, sabor y mucho amor ❤️</h3>
+
+        </section>
+
+        <!-- SOBRE NOSOTROS -->
+
+        <section id="nosotros">
+
+            <h2>Sobre nosotros</h2>
+
+            <p>
+                En Dulce Tentación nos dedicamos a preparar
+                tortas, postres y productos de pastelería
+                para acompañar tus momentos especiales.
+                Trabajamos con dedicación para ofrecerte
+                siempre algo delicioso.
+            </p>
+
+        </section>
+
+        <!-- SECCIÓN ESPECIAL INNERHTML -->
+
+        <section id="interactivo">
+
+            <h2>Conocé nuestros productos</h2>
+
+            <p>Presioná el botón para descubrir una sorpresa.</p>
+
+            <button onclick="mostrarMensaje()">
+                Ver sorpresa
+            </button>
+
+            <div id="resultado">
+
+                <p>¡Tenemos algo dulce para vos!</p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>Dejanos tu mensaje.</p>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre:</label>
+
+                <input
+                type="text"
+                id="nombre"
+                placeholder="Escribí tu nombre"
+                required>
+
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea
+                id="mensaje"
+                placeholder="Escribí tu consulta"
+                required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+            <div id="respuesta"></div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <h3>🍰 Dulce Tentación</h3>
+
+        <p>Gracias por visitar nuestra pastelería.</p>
+
+        <p>© 2026 - Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
